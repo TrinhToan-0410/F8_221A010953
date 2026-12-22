@@ -1,0 +1,15 @@
+00:00 +0: loading C:/dev/LTDD/f8_tin_tuc/test/api_state_test.dart
+00:00 +0: UTF8, query parameters and author endpoint
+00:00 +1: HTTP 404 has distinct status message
+00:00 +2: HTTP 500 has distinct status message
+00:00 +3: HTTP 503 has distinct status message
+00:00 +4: HTTP 403 has distinct status message
+00:00 +5: SocketException becomes network message
+00:00 +6: TimeoutException becomes timeout message
+00:00 +7: Malformed response invalid json becomes domain error
+00:00 +8: Malformed response {} becomes domain error
+00:00 +9: Unexpected JSON field types have safe defaults
+00:00 +10: Refresh failure retains data; filtering does not call API
+00:00 +11: Initial failure can retry into empty result
+00:00 +12: Concurrent load prevented and disposed notifier stays silent
+00:00 +13: All tests passed!

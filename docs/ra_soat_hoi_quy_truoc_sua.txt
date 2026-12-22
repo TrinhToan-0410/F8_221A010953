@@ -1,0 +1,42 @@
+00:00 +0: loading C:/dev/LTDD/f8_tin_tuc/test/api_state_test.dart
+00:00 +0: Invalid UTF8 becomes a readable domain error
+00:00 +0 -1: Invalid UTF8 becomes a readable domain error [E]
+  Expected: throws <Instance of 'LoiMang'>
+    Actual: <Instance of 'Future<List<BaiViet>>'>
+     Which: threw FormatException:<FormatException: Invalid UTF-8 byte (at offset 0)>
+            stack dart:convert                                       Utf8Codec.decode
+                  package:f8_tin_tuc/data/dich_vu_api.dart 86:17     DichVuApi._get
+                  ===== asynchronous gap ===========================
+                  package:matcher                                    expectLater
+                  package:flutter_test/src/widget_tester.dart 507:8  expectLater
+                  test\api_state_test.dart 22:11                     main.<fn>
+                  
+            which is not an instance of 'LoiMang'
+  
+  package:matcher                                    expectLater
+  package:flutter_test/src/widget_tester.dart 507:8  expectLater
+  test\api_state_test.dart 22:11                     main.<fn>
+  
+00:00 +0 -1: An empty offline snapshot is a successful empty state
+00:00 +0 -2: An empty offline snapshot is a successful empty state [E]
+  Expected: TrangThai:<TrangThai.xong>
+    Actual: TrangThai:<TrangThai.loi>
+  
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test\api_state_test.dart 31:5                       main.<fn>
+  
+00:00 +0 -2: UTF8, query parameters and author endpoint
+00:00 +1 -2: HTTP 404 has distinct status message
+00:00 +2 -2: HTTP 500 has distinct status message
+00:00 +3 -2: HTTP 503 has distinct status message
+00:00 +4 -2: HTTP 403 has distinct status message
+00:00 +5 -2: SocketException becomes network message
+00:00 +6 -2: TimeoutException becomes timeout message
+00:00 +7 -2: Malformed response invalid json becomes domain error
+00:00 +8 -2: Malformed response {} becomes domain error
+00:00 +9 -2: Unexpected JSON field types have safe defaults
+00:00 +10 -2: Refresh failure retains data; filtering does not call API
+00:00 +11 -2: Initial failure can retry into empty result
+00:00 +12 -2: Concurrent load prevented and disposed notifier stays silent
+00:00 +13 -2: Some tests failed.
