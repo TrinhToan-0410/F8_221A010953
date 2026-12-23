@@ -1,0 +1,22 @@
+Analyzing f8_tin_tuc...
+No issues found! (ran in 154.6s)
+00:00 +0: loading C:/dev/LTDD/f8_tin_tuc/test/api_state_test.dart
+00:00 +0: C:/dev/LTDD/f8_tin_tuc/test/api_state_test.dart: Failed refresh preserves a successful empty result
+00:00 +1: C:/dev/LTDD/f8_tin_tuc/test/api_state_test.dart: Invalid UTF8 becomes a readable domain error
+00:00 +2: C:/dev/LTDD/f8_tin_tuc/test/api_state_test.dart: An empty offline snapshot is a successful empty state
+00:00 +3: C:/dev/LTDD/f8_tin_tuc/test/api_state_test.dart: UTF8, query parameters and author endpoint
+00:00 +4: C:/dev/LTDD/f8_tin_tuc/test/api_state_test.dart: HTTP 404 has distinct status message
+00:00 +5: C:/dev/LTDD/f8_tin_tuc/test/api_state_test.dart: HTTP 500 has distinct status message
+00:00 +6: C:/dev/LTDD/f8_tin_tuc/test/api_state_test.dart: HTTP 503 has distinct status message
+00:00 +7: C:/dev/LTDD/f8_tin_tuc/test/api_state_test.dart: HTTP 403 has distinct status message
+00:00 +8: C:/dev/LTDD/f8_tin_tuc/test/api_state_test.dart: SocketException becomes network message
+00:00 +9: C:/dev/LTDD/f8_tin_tuc/test/api_state_test.dart: TimeoutException becomes timeout message
+00:00 +10: C:/dev/LTDD/f8_tin_tuc/test/api_state_test.dart: Malformed response invalid json becomes domain error
+00:00 +11: C:/dev/LTDD/f8_tin_tuc/test/api_state_test.dart: Malformed response {} becomes domain error
+00:00 +12: C:/dev/LTDD/f8_tin_tuc/test/api_state_test.dart: Unexpected JSON field types have safe defaults
+00:00 +13: C:/dev/LTDD/f8_tin_tuc/test/detail_dispose_test.dart: Back khi tác giả đang tải không cập nhật widget đã dispose
+00:00 +14: C:/dev/LTDD/f8_tin_tuc/test/detail_dispose_test.dart: Back khi tác giả đang tải không cập nhật widget đã dispose
+00:00 +15: C:/dev/LTDD/f8_tin_tuc/test/detail_dispose_test.dart: Back khi tác giả đang tải không cập nhật widget đã dispose
+00:00 +16: C:/dev/LTDD/f8_tin_tuc/test/detail_dispose_test.dart: Back khi tác giả đang tải không cập nhật widget đã dispose
+00:03 +17: C:/dev/LTDD/f8_tin_tuc/test/refresh_widget_test.dart: Kéo làm mới lỗi vẫn giữ danh sách rỗng và báo SnackBar
+00:05 +18: All tests passed!

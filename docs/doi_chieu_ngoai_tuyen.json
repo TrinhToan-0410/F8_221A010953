@@ -1,0 +1,21 @@
+{
+  "package": "vn.edu.vhu.ltdd.f8_tin_tuc.remaining",
+  "original": {
+    "airplane": "0",
+    "wifi": "1",
+    "data": "1"
+  },
+  "initialOfflineError": true,
+  "retryOnline": true,
+  "offlineRefreshRetainsPosts": true,
+  "settingsRestored": true,
+  "refreshErrorCaptured": true,
+  "offlineFilterEmptyAndRecovery": true,
+  "filterNetworkSettingsRestored": true,
+  "interruptedRefreshRetainsPosts": true,
+  "pendingRefreshIndicatorInHierarchy": false,
+  "emulatorLatencyRestored": true,
+  "pendingRefreshObservedInScreenshot": true,
+  "interruptedRefreshVerification": "Manual review of real sequential screencaps: spinner before airplane mode; retained posts and network-error SnackBar after cut. UI hierarchy polling missed transient SnackBar; not an automated assertion pass.",
+  "emulatorSpeedRestored": true
+}

@@ -234,20 +234,22 @@ class _KhoiTrong extends StatelessWidget {
 
 class ManChiTiet extends StatefulWidget {
   final BaiViet baiViet;
+  final DichVuApi? api;
 
-  const ManChiTiet({super.key, required this.baiViet});
+  const ManChiTiet({super.key, required this.baiViet, this.api});
 
   @override
   State<ManChiTiet> createState() => _ManChiTietState();
 }
 
 class _ManChiTietState extends State<ManChiTiet> {
-  final DichVuApi _api = DichVuApi();
+  late final DichVuApi _api;
   late final Future<TacGia> _tacGia;
 
   @override
   void initState() {
     super.initState();
+    _api = widget.api ?? DichVuApi();
     // Tạo Future MỘT LẦN ở đây. Nếu viết future: _api.layTacGia(...) ngay
     // trong build thì mỗi lần vẽ lại là thêm một lần gọi mạng.
     _tacGia = _api.layTacGia(widget.baiViet.idTacGia);
